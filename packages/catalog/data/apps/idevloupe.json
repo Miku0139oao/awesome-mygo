@@ -1,0 +1,21 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "idevloupe",
+	"name": "idevloupe",
+	"author": "ac0d3r",
+	"kind": "native",
+	"platforms": [
+		"win",
+		"linux",
+		"mac"
+	],
+	"url": "https://idevloupe.imipy.com/",
+	"repo": "ac0d3r/idevloupe",
+	"summary": {
+		"en": "iPhone 设备管理工具"
+	},
+	"description": {
+		"en": "iPhone 设备管理工具"
+	},
+	"added": "2026-12-09T10:27:01Z"
+}
